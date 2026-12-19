@@ -1,0 +1,159 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #e0c3fc, #8ec5fc);
+    min-height: 100vh;
+    color: #29264a;
+}
+
+header {
+    text-align: center;
+    padding: 30px 15px;
+    background: #29264a;
+    color: white;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 16px;
+    color: #ddd8ff;
+}
+
+.container {
+    display: flex;
+    gap: 25px;
+    max-width: 1250px;
+    margin: 35px auto;
+    padding: 20px;
+    align-items: flex-start;
+}
+
+.toolbar {
+    width: 230px;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.12);
+}
+
+.toolbar h2,
+.drawing-area h2 {
+    margin-bottom: 20px;
+    color: #5142a5;
+}
+
+.toolbar label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.toolbar select,
+.toolbar input {
+    width: 100%;
+    cursor: pointer;
+}
+
+.toolbar select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+}
+
+.toolbar input[type="color"] {
+    height: 40px;
+    border: none;
+}
+
+#widthValue {
+    display: block;
+    margin-top: 5px;
+}
+
+.toolbar button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 8px;
+    background: #6c5ce7;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.toolbar button:hover {
+    background: #5142a5;
+    transform: translateY(-2px);
+}
+
+#eraser {
+    background: #e17055;
+}
+
+#eraser:hover {
+    background: #c0392b;
+}
+
+#clear {
+    background: #29264a;
+}
+
+.drawing-area {
+    flex: 1;
+    min-width: 0;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.12);
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #ffffff;
+    border: 2px solid #d6d1ef;
+    border-radius: 8px;
+    cursor: crosshair;
+    touch-action: none;
+}
+
+.hint {
+    text-align: center;
+    margin-top: 12px;
+    color: #777;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #29264a;
+    font-weight: 600;
+}
+
+@media (max-width: 750px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .toolbar {
+        width: 100%;
+    }
+
+    .drawing-area {
+        width: 100%;
+    }
+}
